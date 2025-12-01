@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #004643;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: #004643;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    margin-top: -25px;
+}
+
+
+
+.logo {
+    font-size: 1.8em;
+    color: #fffffe ;
+    user-select: none;
+}
+
+.navegacion a {
+    position: relative;
+    font-size: 1.1em;
+    color: #fffffe;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+.navegacion a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 5px;
+    background: #f9bc60;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+
+.navegacion a:hover::after {
+    transform: scaleX(1);
+}
+
+
+
+.navegacion .btnLogin-popup {
+    width: 150px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #e8e4e6;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #e8e4e6;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .5s;
+}
+
+.navegacion .btnLogin-popup:hover {
+    background: #f9bc60;
+    color:#001e1d;
+    border: 2px solid #f9bc60;
+}
+
+/* Base para todos los contenedores */
+.contenedor {
+    position: relative;
+    width: 500px;
+    height: 490px;
+    background: #e8e4e6;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-vacio {
+    background: none; 
+    border: none;     
+    width: auto;      
+    height: auto;     
+    box-shadow: none; 
+}
+
+.mensaje-inicio {
+    font-size: 3em;
+    color: #fffffe;
+    text-align: center;
+}
+
+.contenedor-form h2{
+    font-size: 2em;
+    color: #001e1d;
+    text-align: center;
+}
+
+.contenedor-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.informacion_usuario h3 {
+    margin: 10px 0; 
+}
+
+
+.informacion_usuario{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.btn {
+    width: 100%;
+    height: 45px;
+    background-color: #f9bc60;
+    border: none;
+    outline: none;
+    border-radius: 6px ;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #001e1d;
+    margin-top: 3%;
+}
+
+/* Contenedor de perfil */
+.contenedor-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%; 
+    max-width: 1500px; 
+    min-width: 600px;
+    margin: 20px auto; 
+    background-color: #ffffff; 
+    border-radius: 20px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    box-sizing: border-box; 
+}
+
+/* Cabecera del perfil */
+.perfil-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px; 
+}
+
+/* Foto de perfil */
+.foto-perfil {
+    width: 150px; 
+    height: 150px;
+    border-radius: 50%; 
+    overflow: hidden; 
+    margin-bottom: 15px; 
+}
+
+.imagen-redonda {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* Nombre del usuario */
+.nombre-usuario {
+    font-size: 1.8em;
+    color: #001e1d;
+    text-align: center;
+    margin: 0;
+}
+
+/* Datos del perfil */
+.perfil-datos {
+    width: 100%; 
+    text-align: center;
+    font-size: 1.2em;
+    color: #001e1d;
+    line-height: 1.8em; 
+}
+
+.perfil-datos p {
+    margin: 10px 0; 
+}
+
+.contenedor-datos {
+    text-align: left;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 5%;
+}
+
+.lista-datos {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 5%;
+}
+
+.lista-datos li {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #001e1d;
+}
+
+.lista-datos li strong {
+    font-weight: bold;
+}
+
+.contenedor-datos h2 {
+    text-align: center;
+    font-size: 2em;
+    color: #001e1d;
+    margin-bottom: 20px;
+}
+
+.contenedor-historial {
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    padding: 20px;
+    max-width: 800px;
+}
+
+.contenedor-historial h2 {
+    font-size: 2em;
+    color: #001e1d;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    font-size: 1.2em;
+    color: #001e1d;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.dropdown {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.resultado-historial {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    color: #001e1d;
+}
+
+#historial-pagos-contenedor {
+    min-height: 600px;
+
+}
+
+#mensaje-error {
+    display: none; 
+    color: rgb(75, 212, 236);
+    background-color: rgba(75, 212, 236, 0.1);
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Contenedor principal */
+.contenedor-pago {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+.pago-header h1 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* Formulario de pago */
+.pago-form {
+    margin-bottom: 20px;
+}
+
+.pago-form label {
+    font-size: 14px;
+    color: #666666;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.pago-form input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.pago-form input:focus {
+    border-color: #00aaff;
+    box-shadow: 0px 0px 8px rgba(0, 170, 255, 0.5);
+}
+
+.btn-pago {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #00aaff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-pago:hover {
+    background-color: #0088cc;
+    transform: scale(1.05);
+}
+
+/* Mensaje de pago */
+#paymentMessage {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ff0000;
+}
+
+/* Footer */
+.pago-footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #888888;
+}
+
+.pago-footer img {
+    height: 24px;
+    margin: 0 5px;
+    vertical-align: middle;
+}
+
+/* Estilizar imágenes en el pie de pago */
+.pago-footer img {
+    height: 40px;
+    margin: 0 10px;
+    vertical-align: middle;
+}
+
+/* Quitar flechitas del input numérico */
+input[type="number"] {
+    -moz-appearance: textfield;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+/* Mejor estilo para la tabla del historial */
+.historial-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.historial-table th, 
+.historial-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.historial-table th {
+    background-color: #004643;
+    color: #ffffff;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.historial-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.historial-table tbody tr:hover {
+    background-color: #f9bc60;
+    color: #001e1d;
+    transition: background-color 0.3s ease;
+}
+
+.btn-pago:hover {
+    background-color: #0088cc;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-pago:focus {
+    outline: none;
+    box-shadow: 0 0 5px #00aaff;
+}
+
+input[type="number"]:hover {
+    border-color: #00aaff;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(0, 170, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        width: 90%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .historial-table {
+        font-size: 0.9em;
+        overflow-x: auto;
+        display: block;
+    }
+}
